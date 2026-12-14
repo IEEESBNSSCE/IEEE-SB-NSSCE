@@ -195,7 +195,7 @@ export const execomEvents: Event[] = [
   date: "2026-10-16T10:00:00Z",
   venue: "Online",
   societyId: "execom",
-  status: "featured",
+  status: "past",
   banner: "https://sb-dataset.vercel.app/gallery/141.jpeg",
   tags: ["IEEE", "Membership", "Session", "Professional Growth"],
   registrationUrl: "https://forms.gle/XTNMbLryjQL1xfp17",
