@@ -92,5 +92,24 @@ export const pesEvents: Event[] = [
       { name: "Krishna J", phone: "8590491308" },
       { name: "Abhinav", phone: "82810 71974" }
     ]
-  }
+  },
+  {
+  id: "pes-e5",
+  slug: "just-a-minute",
+  title: "Just A Minute",
+  description: "IEEE PES SBC NSSCE presents Just A Minute – One Minute. One Topic. Endless Creativity! 💡 Challenge your spontaneity and communication skills by speaking on a given topic for just 60 seconds and making every second count. Open to everyone, this online event lets participants speak on topics of their choice in any language. 🏆 Compete for a prize pool of ₹500 and receive participant certificates. Think Fast. Speak Smart. Own the Minute!",
+  date: "2026-12-17T19:00:00+05:30",
+  venue: "Online – Google Meet",
+  price: "Free",
+  societyId: "pes",
+  status: "upcoming",
+  banner: "https://sb-dataset.vercel.app/events/pes/e5/1.webp",
+  tags: ["Competition", "Communication", "Creativity"],
+  registrationUrl: "https://forms.gle/sHd6Lq2Yo6nL62MP6",
+  gallery: ["https://forms.gle/sHd6Lq2Yo6nL62MP6"],
+  contacts: [
+    { name: "KM Abhinav", phone: "8281071974" },
+    { name: "Hima Salim", phone: "9778103798" }
+  ]
+}
 ];
