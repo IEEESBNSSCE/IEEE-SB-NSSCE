@@ -140,7 +140,7 @@ export const sightEvents: Event[] = [
         name: "Agatha Anna Skariah",
         designation: "Kochi HSR, IEEE SIGHT Kerala Section",
         bio: "Agatha Anna Skariah is Kochi HSR, IEEE SIGHT Kerala Section",
-        photo: "https://sb-dataset.vercel.app/events/ias/e6/2.webp"
+        photo: "https://sb-dataset.vercel.app/events/sight/e6/2.webp"
       }
     ]
   }
