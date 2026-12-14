@@ -80,5 +80,21 @@ export const iasEvents: Event[] = [
         photo: "https://sb-dataset.vercel.app/events/ias/e3/2.png"
       }
     ]
-  }
+  },
+  {
+  id: "ias-e4",
+  slug: "interactive-talk-session-with-alumni",
+  title: "Interactive Talk Session with Our Alumni",
+  description: "From campus to career: hear the real stories that shaped our alumni! 🌟 IEEE IAS SB NSSCE presents an Interactive Talk Session with Our Alumni. Join us for an open conversation with our alumni and discover their journeys, the career paths they chose, the challenges they faced, and the lessons they learned along the way. Get your queries answered live and gain valuable insights to shape your own career journey. Ask. Learn. Get inspired! 💬",
+  date: "2026-12-12T18:00:00+05:30",
+  venue: "Online – Google Meet",
+  price: "Free",
+  time: "7:00 pm",
+  societyId: "ias",
+  status: "upcoming",
+  banner: "https://sb-dataset.vercel.app/events/ias/e4/1.webp",
+  tags: ["Alumni", "Networking", "Career Guidance"],
+  registrationUrl: "https://forms.gle/Npaz6rbk2u2sEM2o9",
+  gallery: ["https://sb-dataset.vercel.app/events/ias/e4/1.webp","https://sb-dataset.vercel.app/events/ias/e4/2.webp", "https://sb-dataset.vercel.app/events/ias/e4/3.webp","https://sb-dataset.vercel.app/events/ias/e4/4.webp","https://sb-dataset.vercel.app/events/ias/e4/5.webp"],
+}
 ];
