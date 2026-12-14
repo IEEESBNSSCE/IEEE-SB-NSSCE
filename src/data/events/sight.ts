@@ -119,6 +119,31 @@ export const sightEvents: Event[] = [
       "https://sb-dataset.vercel.app/events/sight/e5/1.jpeg"
     ]
   },
+  {
+    id: "sight-e6",
+    slug: "ENCORE",
+    title: "ENCORE 3.0: Proposal Writing and IEEE SIGHT Project Funding Opportunities",
+    description: "ENCORE 3.0 – Learn. Write. Get Funded! IEEE SIGHT Kerala Section presents an insightful session on Proposal Writing and IEEE SIGHT Project Funding Opportunities. Join us to learn how to develop impactful project proposals and explore funding opportunities to turn your ideas into meaningful humanitarian projects.",
+    date: "2026-12-12T09:00:00Z",
+    venue: "Google Meet",
+    time: "8:30 pm",
+    price: "Free",
+    societyId: "sight", 
+    status: "past",
+    banner: "https://sb-dataset.vercel.app/events/sight/e6/1.webp",
+    tags: ["Proposal Writing", "Talk Session"],
+    gallery: [
+      "https://sb-dataset.vercel.app/events/sight/e6/1.webp"
+    ],
+    speakers: [
+      {
+        name: "Agatha Anna Skariah",
+        designation: "Kochi HSR, IEEE SIGHT Kerala Section",
+        bio: "Agatha Anna Skariah is Kochi HSR, IEEE SIGHT Kerala Section",
+        photo: "https://sb-dataset.vercel.app/events/ias/e6/2.webp"
+      }
+    ]
+  }
 
 
 ];
