@@ -106,7 +106,7 @@ export const pesEvents: Event[] = [
   banner: "https://sb-dataset.vercel.app/events/pes/e5/1.webp",
   tags: ["Competition", "Communication", "Creativity"],
   registrationUrl: "https://forms.gle/sHd6Lq2Yo6nL62MP6",
-  gallery: ["https://forms.gle/sHd6Lq2Yo6nL62MP6"],
+  gallery: ["https://sb-dataset.vercel.app/events/pes/e5/1.webp"],
   contacts: [
     { name: "KM Abhinav", phone: "8281071974" },
     { name: "Hima Salim", phone: "9778103798" }
